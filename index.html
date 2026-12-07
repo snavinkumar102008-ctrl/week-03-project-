@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Smart Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>TaskFlow.</h1>
+        <p>Smart Project Management Dashboard</p>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>Dashboard Overview</h2>
+            <p>Organize your tasks, track progress and improve productivity.</p>
+        </section>
+
+        <section class="stats">
+
+            <div class="card">
+                <h3>Total Tasks</h3>
+                <h2 id="total">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Completed</h3>
+                <h2 id="completed">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Pending</h3>
+                <h2 id="pending">0</h2>
+            </div>
+
+        </section>
+
+        <section class="progress-section">
+            <h2>Project Progress</h2>
+            <p id="percentage">0%</p>
+
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+        </section>
+
+        <section class="task-section">
+
+            <h2>Task Management</h2>
+
+            <div class="task-input">
+                <input type="text" id="taskInput"
+                placeholder="Enter a new task">
+
+                <button onclick="addTask()">
+                    + Add Task
+                </button>
+            </div>
+
+            <div class="filters">
+
+                <input type="text" id="searchInput"
+                placeholder="Search tasks..."
+                oninput="renderTasks()">
+
+                <select id="filter" onchange="renderTasks()">
+                    <option value="all">All Tasks</option>
+                    <option value="completed">Completed</option>
+                    <option value="pending">Pending</option>
+                </select>
+
+            </div>
+
+            <ul id="taskList"></ul>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>TaskFlow | SaaS & Engineering Project</p>
+        <p>Developed by Navin Kumar</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
